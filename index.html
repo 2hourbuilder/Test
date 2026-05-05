@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Yoga Retreat Website — Three Variants to Compare</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box}
+  body{
+    margin:0;font-family:'Inter',sans-serif;background:#1a1a1a;color:#f4f1ec;
+    min-height:100vh;line-height:1.6;
+  }
+  .wrap{max-width:1200px;margin:0 auto;padding:4rem 2rem}
+  header{text-align:center;margin-bottom:4rem}
+  h1{font-family:'Cormorant Garamond',serif;font-weight:400;font-size:clamp(2.5rem,5vw,4rem);margin:0 0 .4em;letter-spacing:-.01em}
+  h1 em{font-style:italic;color:#C9A66B}
+  .sub{opacity:.7;max-width:54ch;margin:0 auto;font-size:1.05rem}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+  @media(max-width:900px){.grid{grid-template-columns:1fr}}
+  .card{
+    background:#252525;border:1px solid #333;border-radius:12px;overflow:hidden;
+    display:flex;flex-direction:column;
+    transition:transform .3s ease, border-color .3s ease;
+    text-decoration:none;color:inherit;
+  }
+  .card:hover{transform:translateY(-4px);border-color:#C9A66B}
+  .card .preview{
+    height:280px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;
+    font-family:'Cormorant Garamond',serif;font-size:2.4rem;letter-spacing:.02em;
+  }
+  .card.v1 .preview{background:linear-gradient(135deg,#F5EFE6,#ECE3D4);color:#2D2A26}
+  .card.v1 .preview em{color:#C97C5D;font-style:italic}
+  .card.v2 .preview{background:linear-gradient(135deg,#F5E6E0,#E8D5C4);color:#5C3D4A}
+  .card.v2 .preview em{color:#D4A88E;font-style:italic}
+  .card.v3 .preview{background:linear-gradient(135deg,#1F3A3D,#142628);color:#F2EBDD}
+  .card.v3 .preview em{color:#C9A66B;font-style:italic}
+  .card .body{padding:1.6rem 1.6rem 1.8rem}
+  .card .tag{font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;opacity:.6;margin-bottom:.4rem}
+  .card h2{font-family:'Cormorant Garamond',serif;font-weight:400;font-size:1.6rem;margin:0 0 .4em}
+  .card p{margin:0 0 1rem;opacity:.78;font-size:.95rem}
+  .card ul{padding-left:1.1rem;margin:0 0 1.4rem;font-size:.88rem;opacity:.72}
+  .card li{margin-bottom:.3rem}
+  .card .open{
+    align-self:flex-start;display:inline-block;
+    padding:.7rem 1.4rem;background:#C9A66B;color:#1a1a1a;
+    border-radius:999px;font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;font-weight:500;
+  }
+  .note{
+    margin-top:4rem;text-align:center;opacity:.5;font-size:.85rem;
+    border-top:1px solid #2a2a2a;padding-top:2rem;
+  }
+  .note a{color:#C9A66B;text-decoration:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div style="font-size:.78rem;letter-spacing:.3em;text-transform:uppercase;opacity:.6;margin-bottom:1.4rem">Live Preview · Three Variants</div>
+    <h1>Pick the <em>feeling</em> of your retreat.</h1>
+    <p class="sub">Three full website concepts for your yoga & coaching retreats near Granada. Same content, three different aesthetic worlds. Click any variant to open it full-screen.</p>
+  </header>
+
+  <div class="grid">
+    <a class="card v1" href="variant1/">
+      <div class="preview"><span>Solana <em>Retreats</em></span></div>
+      <div class="body">
+        <div class="tag">Variant 01</div>
+        <h2>Editorial · Earth-toned</h2>
+        <p>Magazine-style elegance. Cream, terracotta, and olive. Sophisticated serif typography, generous whitespace, asymmetric grid.</p>
+        <ul>
+          <li>Mood: timeless, refined, considered</li>
+          <li>Best for: women in their 30s–50s, design-literate</li>
+          <li>Vibe: Kinfolk meets Cereal magazine</li>
+        </ul>
+        <span class="open">Open Variant 01 →</span>
+      </div>
+    </a>
+
+    <a class="card v2" href="variant2/">
+      <div class="preview"><span><em>florecer</em></span></div>
+      <div class="body">
+        <div class="tag">Variant 02</div>
+        <h2>Soft · Feminine · Nurturing</h2>
+        <p>Dusty rose & sage with organic blob shapes. Italiana display type. Rounded corners, gentle gradients, an intimate voice that feels like a friend writing.</p>
+        <ul>
+          <li>Mood: warm, welcoming, emotional</li>
+          <li>Best for: women seeking softness & permission</li>
+          <li>Vibe: feminine wellness, modern healing</li>
+        </ul>
+        <span class="open">Open Variant 02 →</span>
+      </div>
+    </a>
+
+    <a class="card v3" href="variant3/">
+      <div class="preview"><span>Casa <em>Andaluza</em></span></div>
+      <div class="body">
+        <div class="tag">Variant 03</div>
+        <h2>Bold · Mediterranean luxe</h2>
+        <p>Deep teal & gold. Full-bleed dramatic photography, parallax villa banner, animated testimonial carousel. Premium, confident, destination-led.</p>
+        <ul>
+          <li>Mood: luxurious, dramatic, aspirational</li>
+          <li>Best for: higher-priced retreats, premium positioning</li>
+          <li>Vibe: AMAN resorts meets Spanish villa</li>
+        </ul>
+        <span class="open">Open Variant 03 →</span>
+      </div>
+    </a>
+  </div>
+
+  <div class="note">
+    Test the contact form on each variant — it shows a confirmation message on submit (no backend wired yet, but ready to connect to Formspree, Resend, your inbox, etc.). <br/>
+    Once you tell me which direction you love, I'll polish that one and we can swap in your real photos, copy, and dates.
+  </div>
+</div>
+</body>
+</html>

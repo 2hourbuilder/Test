@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Solana Retreats — Yoga & Coaching for Women · Granada, Spain</title>
+<meta name="description" content="Editorial-style yoga retreats and women's group coaching in a sun-soaked villa near Granada, Spain. Weekly sessions, weekend workshops, full-week retreats." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#F5EFE6;
+    --cream-deep:#ECE3D4;
+    --terracotta:#C97C5D;
+    --terracotta-deep:#A85E40;
+    --olive:#7B8A5E;
+    --charcoal:#2D2A26;
+    --ink:#3a342d;
+    --line:rgba(45,42,38,.18);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:'Inter',sans-serif;
+    color:var(--ink);
+    background:var(--cream);
+    font-weight:300;
+    line-height:1.65;
+    font-size:16px;
+  }
+  h1,h2,h3,h4,.serif{
+    font-family:'Cormorant Garamond',serif;
+    font-weight:400;
+    letter-spacing:-0.01em;
+    color:var(--charcoal);
+    line-height:1.1;
+  }
+  h1{font-size:clamp(3rem,7vw,6.5rem); font-weight:300}
+  h2{font-size:clamp(2.2rem,4.5vw,4rem); margin:0 0 .4em}
+  h3{font-size:clamp(1.4rem,2vw,1.8rem)}
+  p{margin:0 0 1.2em}
+  a{color:inherit}
+  .eyebrow{
+    font-family:'Inter',sans-serif;
+    font-size:.72rem;
+    font-weight:500;
+    letter-spacing:.32em;
+    text-transform:uppercase;
+    color:var(--terracotta-deep);
+  }
+  .container{max-width:1280px;margin:0 auto;padding:0 clamp(1.25rem,4vw,3rem)}
+  .btn{
+    display:inline-block;
+    padding:.95rem 2rem;
+    border:1px solid var(--charcoal);
+    background:var(--charcoal);
+    color:var(--cream);
+    text-decoration:none;
+    font-size:.78rem;
+    letter-spacing:.22em;
+    text-transform:uppercase;
+    transition:all .25s ease;
+    cursor:pointer;
+  }
+  .btn:hover{background:var(--terracotta-deep);border-color:var(--terracotta-deep)}
+  .btn-outline{background:transparent;color:var(--charcoal)}
+  .btn-outline:hover{background:var(--charcoal);color:var(--cream)}
+
+  /* Nav */
+  nav{
+    position:fixed;top:0;left:0;right:0;z-index:50;
+    padding:1.25rem 0;
+    backdrop-filter:blur(10px);
+    background:rgba(245,239,230,.78);
+    border-bottom:1px solid transparent;
+    transition:border-color .3s;
+  }
+  nav.scrolled{border-color:var(--line)}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between}
+  .brand{font-family:'Cormorant Garamond',serif;font-size:1.6rem;letter-spacing:.04em}
+  .brand span{color:var(--terracotta-deep);font-style:italic}
+  .nav-links{display:flex;gap:2.5rem;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase}
+  .nav-links a{text-decoration:none;color:var(--charcoal);opacity:.75;transition:opacity .2s}
+  .nav-links a:hover{opacity:1;color:var(--terracotta-deep)}
+  @media(max-width:760px){.nav-links{display:none}}
+
+  /* Hero */
+  .hero{
+    min-height:100vh;
+    display:grid;
+    grid-template-columns:1.05fr 1fr;
+    gap:0;
+    padding-top:80px;
+  }
+  .hero-text{
+    padding:clamp(3rem,8vw,7rem) clamp(1.5rem,5vw,5rem) 4rem;
+    display:flex;flex-direction:column;justify-content:center;
+  }
+  .hero-text h1{margin:.4em 0 .3em}
+  .hero-text h1 em{font-style:italic;color:var(--terracotta-deep);font-weight:300}
+  .hero-text .lead{
+    font-family:'Cormorant Garamond',serif;
+    font-size:clamp(1.15rem,1.5vw,1.4rem);
+    font-style:italic;
+    color:var(--ink);
+    max-width:32ch;
+    margin-bottom:2.4rem;
+    line-height:1.5;
+  }
+  .hero-meta{
+    display:flex;gap:2rem;align-items:center;flex-wrap:wrap;
+    margin-top:2.5rem;font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ink);opacity:.7;
+  }
+  .hero-meta strong{color:var(--terracotta-deep);font-weight:500}
+  .hero-image{
+    background:url('https://images.unsplash.com/photo-1545389336-cf090694435e?w=1400&q=80') center/cover;
+    min-height:60vh;
+    position:relative;
+  }
+  .hero-image::after{
+    content:'';position:absolute;inset:0;
+    background:linear-gradient(135deg,transparent 60%,rgba(45,42,38,.15));
+  }
+  .hero-tag{
+    position:absolute;bottom:2rem;right:2rem;
+    background:var(--cream);padding:1rem 1.5rem;
+    font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.1rem;
+    box-shadow:0 8px 30px rgba(0,0,0,.08);
+  }
+  @media(max-width:900px){
+    .hero{grid-template-columns:1fr;}
+    .hero-image{min-height:50vh;order:2}
+    .hero-text{order:1;padding-bottom:2rem}
+  }
+
+  /* Section base */
+  section{padding:clamp(4rem,9vw,8rem) 0;position:relative}
+  .section-head{display:grid;grid-template-columns:1fr 2fr;gap:3rem;margin-bottom:4rem;align-items:end}
+  .section-head .label{padding-top:.4rem;border-top:1px solid var(--line)}
+  @media(max-width:760px){.section-head{grid-template-columns:1fr;gap:1rem}}
+
+  /* About */
+  .about{background:var(--cream)}
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+  .about-grid img{width:100%;height:680px;object-fit:cover}
+  .about-text p{font-size:1.05rem;max-width:48ch}
+  .about-text .signature{
+    font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.6rem;color:var(--terracotta-deep);
+    margin-top:2rem;
+  }
+  @media(max-width:900px){.about-grid{grid-template-columns:1fr;gap:2.5rem}.about-grid img{height:420px}}
+
+  /* Offerings */
+  .offerings{background:var(--cream-deep)}
+  .offer-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+  .offer{
+    background:var(--cream);
+    padding:0;
+    display:flex;flex-direction:column;
+    transition:transform .35s ease, box-shadow .35s;
+  }
+  .offer:hover{transform:translateY(-6px);box-shadow:0 20px 50px rgba(45,42,38,.1)}
+  .offer-img{height:280px;background-size:cover;background-position:center}
+  .offer-body{padding:2rem 2rem 2.5rem;flex:1;display:flex;flex-direction:column}
+  .offer h3{margin:.4em 0 .6em}
+  .offer .price{
+    font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.3rem;color:var(--terracotta-deep);
+    margin-top:auto;padding-top:1rem;border-top:1px solid var(--line);
+  }
+  .offer ul{padding-left:1.2rem;margin:0 0 1.2rem;font-size:.95rem}
+  .offer li{margin-bottom:.4rem}
+  @media(max-width:900px){.offer-grid{grid-template-columns:1fr}}
+
+  /* Villa */
+  .villa{background:var(--cream)}
+  .villa-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:1.25rem}
+  .villa-grid img{width:100%;height:100%;object-fit:cover;display:block}
+  .v1{grid-column:1/8;height:520px}
+  .v2{grid-column:8/13;height:250px}
+  .v3{grid-column:8/13;height:258px}
+  .v4{grid-column:1/5;height:340px}
+  .v5{grid-column:5/9;height:340px}
+  .v6{grid-column:9/13;height:340px}
+  @media(max-width:760px){
+    .v1,.v2,.v3,.v4,.v5,.v6{grid-column:1/-1;height:240px}
+  }
+  .villa-quote{
+    margin-top:4rem;text-align:center;
+    font-family:'Cormorant Garamond',serif;
+    font-size:clamp(1.5rem,2.6vw,2.4rem);font-style:italic;
+    max-width:32ch;margin-left:auto;margin-right:auto;line-height:1.3;
+    color:var(--charcoal);
+  }
+  .villa-quote::before,.villa-quote::after{content:'—';color:var(--terracotta-deep);margin:0 .6rem}
+
+  /* Testimonials */
+  .testimonials{background:var(--charcoal);color:var(--cream)}
+  .testimonials .eyebrow{color:#E0A88B}
+  .testimonials h2{color:var(--cream)}
+  .test-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:3rem}
+  .test{font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-style:italic;line-height:1.5}
+  .test-author{
+    margin-top:1.5rem;font-family:'Inter',sans-serif;font-style:normal;
+    font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:#E0A88B;
+  }
+  @media(max-width:760px){.test-grid{grid-template-columns:1fr;gap:2rem}}
+
+  /* Contact */
+  .contact{background:var(--cream-deep)}
+  .contact-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:5rem;align-items:start}
+  .contact-info p{max-width:34ch}
+  .contact-info .row{
+    display:flex;gap:1rem;align-items:flex-start;
+    padding:1.2rem 0;border-bottom:1px solid var(--line);
+  }
+  .contact-info .row:last-of-type{border-bottom:0}
+  .contact-info .row b{
+    font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:400;
+    font-size:1.15rem;display:block;color:var(--terracotta-deep);margin-bottom:.2rem;
+  }
+  form{background:var(--cream);padding:clamp(2rem,4vw,3rem)}
+  .field{margin-bottom:1.4rem}
+  label{
+    display:block;font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;
+    margin-bottom:.5rem;color:var(--charcoal);font-weight:500;
+  }
+  input,select,textarea{
+    width:100%;border:0;border-bottom:1px solid var(--line);
+    background:transparent;padding:.7rem 0 .8rem;
+    font-family:inherit;font-size:1rem;color:var(--charcoal);
+    transition:border-color .2s;
+  }
+  input:focus,select:focus,textarea:focus{outline:none;border-bottom-color:var(--terracotta-deep)}
+  textarea{resize:vertical;min-height:110px}
+  .form-row{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+  @media(max-width:760px){
+    .contact-grid{grid-template-columns:1fr;gap:2.5rem}
+    .form-row{grid-template-columns:1fr;gap:0}
+  }
+  .success{
+    display:none;background:var(--olive);color:var(--cream);padding:1.5rem;
+    font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.2rem;text-align:center;
+  }
+  .success.show{display:block}
+
+  /* Footer */
+  footer{background:var(--charcoal);color:var(--cream);padding:3rem 0 2rem;font-size:.85rem}
+  .foot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;opacity:.7}
+  .foot a{color:var(--cream);text-decoration:none;margin-left:1.5rem}
+
+  /* Reveal animation */
+  .reveal{opacity:0;transform:translateY(30px);transition:opacity 1s ease, transform 1s ease}
+  .reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+<nav id="nav">
+  <div class="container nav-inner">
+    <div class="brand">Solana <span>Retreats</span></div>
+    <div class="nav-links">
+      <a href="#about">Story</a>
+      <a href="#offerings">Retreats</a>
+      <a href="#villa">The Villa</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-text">
+    <span class="eyebrow">Yoga · Coaching · Granada, Spain</span>
+    <h1>Come home to <em>yourself</em>.</h1>
+    <p class="lead">Sun-soaked yoga retreats and intimate group coaching for women, held in a centuries-old villa nestled in the hills above Granada.</p>
+    <div>
+      <a class="btn" href="#offerings">Explore Retreats</a>
+      <a class="btn btn-outline" href="#contact" style="margin-left:.5rem">Reserve Your Spot</a>
+    </div>
+    <div class="hero-meta">
+      <div><strong>Next retreat</strong> · 14 – 21 June 2026</div>
+      <div><strong>8 women</strong> · 7 nights · all inclusive</div>
+    </div>
+  </div>
+  <div class="hero-image">
+    <div class="hero-tag">Sierra Nevada · Andalucía</div>
+  </div>
+</header>
+
+<section class="about" id="about">
+  <div class="container">
+    <div class="section-head">
+      <div class="label"><span class="eyebrow">The Invitation</span></div>
+      <div></div>
+    </div>
+    <div class="about-grid">
+      <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=1100&q=80" alt="Woman practicing yoga" />
+      <div class="about-text reveal">
+        <h2>A space for women to slow down, listen, and bloom.</h2>
+        <p>I'm Elena — yoga teacher, certified women's coach, and the heart behind Solana. After a decade leading practice across Europe, I came home to Andalucía to build something rare: a retreat that holds you.</p>
+        <p>Mornings begin slow, with sun on tile floors and the smell of orange blossom. Days move between movement and stillness, conversation and silence — between the ancient practice of yoga and the deeply human work of belonging to yourself.</p>
+        <p>This is not a wellness performance. It's a return.</p>
+        <div class="signature">— Elena Marín, Founder</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="offerings" id="offerings">
+  <div class="container">
+    <div class="section-head">
+      <div class="label"><span class="eyebrow">Three Ways In</span></div>
+      <div><h2>Choose how deep you want to go.</h2></div>
+    </div>
+    <div class="offer-grid">
+      <article class="offer reveal">
+        <div class="offer-img" style="background-image:url('https://images.unsplash.com/photo-1588286840104-8957b019727f?w=900&q=80')"></div>
+        <div class="offer-body">
+          <span class="eyebrow">Weekly</span>
+          <h3>Yoga Sessions</h3>
+          <p>Drop in for a single morning. Slow vinyasa under olive trees, finishing with mint tea on the terrace. Open to women living in or visiting Andalucía.</p>
+          <ul>
+            <li>90 minutes of guided practice</li>
+            <li>Tuesday & Thursday, 9 a.m.</li>
+            <li>All levels welcomed</li>
+          </ul>
+          <div class="price">From €28 per session</div>
+        </div>
+      </article>
+      <article class="offer reveal">
+        <div class="offer-img" style="background-image:url('https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=900&q=80')"></div>
+        <div class="offer-body">
+          <span class="eyebrow">Weekend</span>
+          <h3>Coaching Workshops</h3>
+          <p>Two days woven together: yoga, breathwork, and small-circle coaching. Themes shift seasonally — boundaries, voice, transition, self-trust.</p>
+          <ul>
+            <li>Friday evening to Sunday afternoon</li>
+            <li>Six women per circle</li>
+            <li>All meals & accommodation</li>
+          </ul>
+          <div class="price">From €640 per weekend</div>
+        </div>
+      </article>
+      <article class="offer reveal">
+        <div class="offer-img" style="background-image:url('https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=900&q=80')"></div>
+        <div class="offer-body">
+          <span class="eyebrow">Signature</span>
+          <h3>Full-Week Retreat</h3>
+          <p>Seven nights to fully arrive. Daily yoga, group coaching, hikes through the Alpujarras, slow Andalusian meals, and time enough to remember who you were before the noise.</p>
+          <ul>
+            <li>Eight women, intimate by design</li>
+            <li>Private en-suite rooms</li>
+            <li>All inclusive · airport transfers</li>
+          </ul>
+          <div class="price">From €1,890 per week</div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="villa" id="villa">
+  <div class="container">
+    <div class="section-head">
+      <div class="label"><span class="eyebrow">The Villa</span></div>
+      <div><h2>A 17th-century cortijo, lovingly restored.</h2></div>
+    </div>
+    <div class="villa-grid">
+      <img class="v1" src="https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=1200&q=80" alt="Spanish villa" />
+      <img class="v2" src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800&q=80" alt="Pool" />
+      <img class="v3" src="https://images.unsplash.com/photo-1444930694458-01babe71870d?w=800&q=80" alt="Olive grove" />
+      <img class="v4" src="https://images.unsplash.com/photo-1540541338287-41700207dee6?w=800&q=80" alt="Bedroom" />
+      <img class="v5" src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80" alt="Yoga shala" />
+      <img class="v6" src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=800&q=80" alt="Terrace" />
+    </div>
+    <p class="villa-quote">There is a quiet here that you can hear.</p>
+  </div>
+</section>
+
+<section class="testimonials">
+  <div class="container">
+    <div class="section-head">
+      <div class="label"><span class="eyebrow">In Their Words</span></div>
+      <div><h2>What women carry home.</h2></div>
+    </div>
+    <div class="test-grid">
+      <div class="test">
+        "I came to Solana exhausted, performing a version of myself I'd outgrown. I left with a softer voice and a clearer one."
+        <div class="test-author">Marta · Berlin</div>
+      </div>
+      <div class="test">
+        "Elena's coaching is precise the way a good poem is — every word placed. I'm still unfolding what shifted that week."
+        <div class="test-author">Sophie · London</div>
+      </div>
+      <div class="test">
+        "The villa, the food, the women. I have never felt so met. I am already booked for next spring."
+        <div class="test-author">Anneliese · Amsterdam</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="section-head">
+      <div class="label"><span class="eyebrow">Begin</span></div>
+      <div><h2>Tell me what you're seeking.</h2></div>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <p>Each retreat is held in small circle — six to eight women — so I read every message myself. Expect a thoughtful reply within two days.</p>
+        <div class="row"><div><b>Write</b>hello@solanaretreats.com</div></div>
+        <div class="row"><div><b>Call</b>+34 623 12 84 09</div></div>
+        <div class="row"><div><b>Visit</b>Cortijo de la Luz · Sierra Nevada · Granada</div></div>
+        <div class="row"><div><b>Follow</b>@solana.retreats</div></div>
+      </div>
+      <form id="contact-form" novalidate>
+        <div class="success" id="success">Thank you — your message is on its way to Elena. You'll hear back within two days.</div>
+        <div class="form-row">
+          <div class="field"><label for="name">Your name</label><input id="name" name="name" required /></div>
+          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required /></div>
+        </div>
+        <div class="field">
+          <label for="interest">I'm interested in</label>
+          <select id="interest" name="interest">
+            <option>A weekly yoga session</option>
+            <option>A weekend coaching workshop</option>
+            <option>The full-week retreat</option>
+            <option>I'm not sure yet</option>
+          </select>
+        </div>
+        <div class="field"><label for="message">A few words about what you're looking for</label><textarea id="message" name="message" rows="4"></textarea></div>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container foot">
+    <div>© 2026 Solana Retreats · Granada, Spain</div>
+    <div>
+      <a href="#about">About</a>
+      <a href="#offerings">Retreats</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 20));
+
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); });
+  }, { threshold: .15 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  document.getElementById('contact-form').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const ok = document.getElementById('name').value && document.getElementById('email').value;
+    if (!ok) return;
+    document.getElementById('success').classList.add('show');
+    e.target.querySelectorAll('input,select,textarea,button').forEach(f => f.disabled = true);
+  });
+</script>
+</body>
+</html>
